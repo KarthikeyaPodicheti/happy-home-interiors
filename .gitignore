@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+*.log
+.env
+.vercel
+current_screenshot.png
+downloaded_images/
+downloaded_videos/
+google-maps-downloader.js
+final-download.js
+cli.js
+index.js
+package-lock.json

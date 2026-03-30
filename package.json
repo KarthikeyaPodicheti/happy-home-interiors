@@ -1,0 +1,32 @@
+{
+  "name": "google-maps-downloader",
+  "version": "1.0.0",
+  "description": "Download images and videos from Google Maps links using Playwright",
+  "main": "index.js",
+  "bin": {
+    "gm-download": "./cli.js",
+    "gm-downloader": "./cli.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "download": "node google-maps-downloader.js",
+    "mcp": "node mcp-server.js",
+    "setup": "node setup-mcp.js",
+    "link": "npm link",
+    "unlink": "npm unlink"
+  },
+  "keywords": ["playwright", "google-maps", "images", "download", "video"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "fluent-ffmpeg": "^2.1.2",
+    "ytdl-core": "^4.11.5",
+    "youtube-dl-exec": "^2.5.0",
+    "progress": "^2.0.3"
+  }
+}
