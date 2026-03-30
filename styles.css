@@ -886,6 +886,47 @@ img {
     transform: scale(1.1);
 }
 
+/* ===== MOBILE STICKY CTA ===== */
+.mobile-sticky-footer {
+    display: none;
+}
+
+@media screen and (max-width: 768px) {
+    body {
+        padding-bottom: 70px;
+    }
+    
+    .mobile-sticky-footer {
+        display: block;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background-color: var(--color-white);
+        padding: 10px 20px;
+        box-shadow: 0 -4px 15px rgba(0,0,0,0.1);
+        z-index: 1000;
+        text-align: center;
+    }
+    
+    .btn-sticky {
+        display: block;
+        width: 100%;
+        font-size: 1.05rem;
+        padding: 14px 0;
+        letter-spacing: 0.5px;
+        box-shadow: 0 4px 10px rgba(193, 113, 79, 0.3);
+    }
+    
+    .floating-wa {
+        bottom: 95px;
+        right: 20px;
+        width: 50px;
+        height: 50px;
+        font-size: 30px;
+    }
+}
+
 /* ===== RESPONSIVE ===== */
 @media screen and (max-width: 992px) {
     .why-us-content, .grid-2 {
